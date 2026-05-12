@@ -46,6 +46,8 @@ Run `python posthoc.py` to use posthoc mothods to evaluate the selected model. Y
 |EGM-2 MHC Loss|`epitope` `TCR A` `TCR B`|binder, MLM, MHC|`projects/lossdesigns/mhc_loss_v2/config.json`|`configs/posthocs/precotcrabsep_2peptide_binder_v2.json`|
 |EGM-2 TRVJ Loss|`epitope` `TCR A` `TCR B`|binder, MLM, TRVJ|`projects/lossdesigns/trvj_loss_v2/config.json`|`configs/posthocs/precotcrabsep_2peptide_binder_v2.json`|
 
+## Model Weights
+Model weights can be found at HuggingFace: https://huggingface.co/jli78/EGM/
 
 ## Cite
 ```bibtex
@@ -58,10 +60,11 @@ Run `python posthoc.py` to use posthoc mothods to evaluate the selected model. Y
 ```
 For QCAI and TCRXAI, please cite:
 ```bibtex
-@article{li2025quantifying,
+@inproceedings{"li2026quantifying,
   title={Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding},
   author={Li, Jiarui and Yin, Zixiang and Smith, Haley and Ding, Zhengming and Landry, Samuel J and Mettu, Ramgopal R},
-  journal={arXiv preprint arXiv:2507.03197},
-  year={2025}
+  booktitle={In Proceedings of The Fourteenth International Conference on Learning Representations},
+  pages={1--10},
+  year={2026}
 }
 ```
